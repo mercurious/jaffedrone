@@ -33,8 +33,8 @@ same platform layer and build, its own engine, and HI5's Wi-Fi sync so the two l
 - Sync interop: `make build/jd_synctest`, run `build/jd_synctest LEAD|FOLLOW|AUTO BPM SECONDS` against HI5's
   `build/hi5_synctest`. Protocol facts (HI5S, UDP 5150) live in HI5's HANDOFF.md and `src/sync.c` there.
 - Install: `make install SD=/path/to/card` or the one-line `install.sh` (README; `JD_HOST`, `JD_USER`,
-  `JD_FORCE`). Device: SSH on via Apps > Tweaks > Network > SSH, login `onion`/`onion`, owner's unit usually
-  at 192.168.1.28. App folder `SD:/App/Jaffedrone`, state in `jaffedrone.sav` (kept on update).
+  `JD_FORCE`). Device: SSH on via Apps > Tweaks > Network > SSH, login `onion`/`onion` (ask the owner for the
+  unit's address). App folder `SD:/App/Jaffedrone`, state in `jaffedrone.sav` (kept on update).
 - Release: bump `JD_VERSION` in `src/engine.h`, tag `v<ver>` and push, then `make release` with `gh` on the
   `mercurious` account.
 - Device-side steps (SSH, password entry) are often run by the owner; hand him the command if blocked.
