@@ -6,6 +6,9 @@ against Onion's own SDL 1.2; `make test` renders screenshots and audio on the ho
 `build/test`. The platform layer (gfx, font, SDL front-end, build) is shared in spirit with
 the sibling HI5 project; the engine is its own.
 
+Memory: read HANDOFF.md first; record decisions in DECISIONS.md; update both and commit before ending a
+session (see ~/AGENTS.md § MEMORY).
+
 ## Git identity firewall
 
 The maintainer has two GitHub identities that must never cross. Each repo belongs to exactly
